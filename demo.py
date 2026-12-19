@@ -1,2 +1,1 @@
-name = input("name:")
-print("Hi", name)
+print("Hello HW3")
